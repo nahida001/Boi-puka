@@ -4,9 +4,8 @@ const navbar = () => {
     const links=<>
 
     <Link to="/"><li><a>Home</a></li></Link>
-        <li><a>Listed Books</a></li>
-       <Link to="/About"><li><a>Page to Read</a></li></Link>
-     
+      <Link to="/About"><li><a>About</a></li></Link>
+       <Link to="/readList"><li><a>Listed Books</a></li></Link>
     
     </>
 
